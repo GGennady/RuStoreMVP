@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">RuStoreMVP</string>
+    <string name="onboarding">Добро пожаловать в MVP RuStore!</string>
+</resources>

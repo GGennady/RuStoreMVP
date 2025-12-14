@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_nav"
+    app:startDestination="@id/appListFragment">
+
+    <fragment
+        android:id="@+id/appListFragment"
+        android:name="com.ggennady.rustoremvp.screens.AppListFragment"
+        android:label="fragment_app_list"
+        tools:layout="@layout/fragment_app_list" >
+        <action
+            android:id="@+id/action_appListFragment_to_appDetailFragment"
+            app:destination="@id/appDetailFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/appDetailFragment"
+        android:name="com.ggennady.rustoremvp.screens.AppDetailFragment"
+        android:label="fragment_app_detail"
+        tools:layout="@layout/fragment_app_detail">
+        <argument
+            android:name="appId"
+            app:argType="integer"/>
+    </fragment>
+    <fragment
+        android:id="@+id/onboardingFragment"
+        android:name="com.ggennady.rustoremvp.screens.OnboardingFragment"
+        android:label="fragment_onboarding"
+        tools:layout="@layout/fragment_onboarding" />
+</navigation>
